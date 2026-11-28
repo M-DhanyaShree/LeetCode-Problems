@@ -255,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0567-permutation-in-string) |
 | [0621-task-scheduler](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0621-task-scheduler) |
+| [0763-partition-labels](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0763-partition-labels) |
 | [0819-most-common-word](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0819-most-common-word) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2747-count-zero-request-servers](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/2747-count-zero-request-servers) |
@@ -332,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0455-assign-cookies) |
 | [0567-permutation-in-string](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0680-valid-palindrome-ii) |
+| [0763-partition-labels](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0763-partition-labels) |
 | [0876-middle-of-the-linked-list](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -370,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0516-longest-palindromic-subsequence](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0516-longest-palindromic-subsequence) |
 | [0567-permutation-in-string](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0680-valid-palindrome-ii) |
+| [0763-partition-labels](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0763-partition-labels) |
 | [0796-rotate-string](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0796-rotate-string) |
 | [0819-most-common-word](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0819-most-common-word) |
 | [0856-score-of-parentheses](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0856-score-of-parentheses) |
@@ -424,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0502-ipo](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0502-ipo) |
 | [0621-task-scheduler](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0621-task-scheduler) |
 | [0680-valid-palindrome-ii](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0680-valid-palindrome-ii) |
+| [0763-partition-labels](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0763-partition-labels) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1903-largest-odd-number-in-string](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/1903-largest-odd-number-in-string) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/2091-removing-minimum-and-maximum-from-array) |
