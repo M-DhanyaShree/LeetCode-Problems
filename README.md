@@ -469,6 +469,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0152-maximum-product-subarray) |
 | [0300-longest-increasing-subsequence](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0322-coin-change) |
+| [0338-counting-bits](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0338-counting-bits) |
 | [0435-non-overlapping-intervals](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0435-non-overlapping-intervals) |
 | [0464-can-i-win](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0464-can-i-win) |
 | [0486-predict-the-winner](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0486-predict-the-winner) |
@@ -494,6 +495,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0268-missing-number) |
+| [0338-counting-bits](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0338-counting-bits) |
 | [0464-can-i-win](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0464-can-i-win) |
 ## Prefix Sum
 |  |
