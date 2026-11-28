@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0994-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/1046-last-stone-weight) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1094-car-pooling](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/1094-car-pooling) |
 | [1254-number-of-closed-islands](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/1254-number-of-closed-islands) |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/1293-shortest-path-in-a-grid-with-obstacles-elimination) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -291,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0502-ipo](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0502-ipo) |
 | [0621-task-scheduler](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0621-task-scheduler) |
+| [1094-car-pooling](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/1094-car-pooling) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2747-count-zero-request-servers](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/2747-count-zero-request-servers) |
@@ -490,12 +492,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0560-subarray-sum-equals-k) |
+| [1094-car-pooling](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/1094-car-pooling) |
 | [3904-smallest-stable-index-ii](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/3904-smallest-stable-index-ii) |
 ## Simulation
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0054-spiral-matrix) |
 | [0068-text-justification](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0068-text-justification) |
+| [1094-car-pooling](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/1094-car-pooling) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3838-weighted-word-mapping](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/3838-weighted-word-mapping) |
 ## Stack
@@ -535,6 +539,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0502-ipo](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0502-ipo) |
 | [0621-task-scheduler](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0621-task-scheduler) |
 | [1046-last-stone-weight](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/1046-last-stone-weight) |
+| [1094-car-pooling](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/1094-car-pooling) |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Bucket Sort
