@@ -604,6 +604,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0695-max-area-of-island) |
+| [1192-critical-connections-in-a-network](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/1192-critical-connections-in-a-network) |
 | [1254-number-of-closed-islands](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Breadth-First Search
@@ -676,6 +677,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0684-redundant-connection) |
+| [1192-critical-connections-in-a-network](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/1192-critical-connections-in-a-network) |
 ## Topological Sort
 |  |
 | ------- |
@@ -806,4 +808,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0455-assign-cookies) |
+## Biconnected Component
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/1192-critical-connections-in-a-network) |
+## Bridge (Graph)
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/1192-critical-connections-in-a-network) |
 <!---LeetCode Topics End-->
