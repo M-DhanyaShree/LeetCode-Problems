@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/2106-maximum-fruits-harvested-after-at-most-k-steps) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [2747-count-zero-request-servers](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/2747-count-zero-request-servers) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1552-magnetic-force-between-two-balls](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/1552-magnetic-force-between-two-balls) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/2106-maximum-fruits-harvested-after-at-most-k-steps) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 ## Matrix
 |  |
@@ -432,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0658-find-k-closest-elements) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [1652-defuse-the-bomb](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/1652-defuse-the-bomb) |
+| [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/2106-maximum-fruits-harvested-after-at-most-k-steps) |
 | [2747-count-zero-request-servers](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/2747-count-zero-request-servers) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -528,6 +531,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/0560-subarray-sum-equals-k) |
 | [1094-car-pooling](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/1109-corporate-flight-bookings) |
+| [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/2106-maximum-fruits-harvested-after-at-most-k-steps) |
 | [3904-smallest-stable-index-ii](https://github.com/M-DhanyaShree/LeetCode-Problems/tree/master/3904-smallest-stable-index-ii) |
 ## Simulation
 |  |
